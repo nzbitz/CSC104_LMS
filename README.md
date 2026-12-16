@@ -1,6 +1,5 @@
-# Library Management System — Caraga State University
+# Library Management System
 
-**Members:** Wendell Mae L. Pedroso & Nicole E. Riveral
 **Architecture:** Simple Java OOP (Lecture 6) + Java Swing (16 source files, no database)
 
 Students **do not log in**. They go to the library desk, and the Librarian records every
