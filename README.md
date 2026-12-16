@@ -1,6 +1,6 @@
 # Library Management System
 
-**Architecture:** Simple Java OOP (Lecture 6) + Java Swing (16 source files, no database)
+**Architecture:** Simple Java OOP + Java Swing (16 source files, no database)
 
 Students **do not log in**. They go to the library desk, and the Librarian records every
 transaction (borrow, return, service hours) in the system.
